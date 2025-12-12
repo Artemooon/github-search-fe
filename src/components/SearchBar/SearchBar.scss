@@ -1,0 +1,24 @@
+.search-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 20px;
+
+  &.centered {
+    height: 100vh;
+    justify-content: center;
+  }
+
+  input {
+    padding: 10px;
+    margin-bottom: 10px;
+    font-size: 16px;
+    width: 300px;
+  }
+
+  select {
+    padding: 10px;
+    font-size: 16px;
+    width: 320px;
+  }
+}

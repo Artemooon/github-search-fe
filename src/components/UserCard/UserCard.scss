@@ -1,0 +1,132 @@
+.user-card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 16px;
+    transition: box-shadow 0.2s ease;
+
+    &:hover {
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    }
+
+    &__header {
+        text-align: center;
+    }
+
+    &__avatar {
+        width: 80px;
+        height: 80px;
+        border-radius: 50%;
+        margin: 0 auto 12px;
+        display: block;
+    }
+
+    &__login {
+        font-size: 1.125rem;
+        font-weight: 600;
+        color: #111827;
+        margin-bottom: 4px;
+    }
+
+    &__name {
+        font-size: 0.875rem;
+        color: #4b5563;
+        margin-bottom: 4px;
+    }
+
+    &__id {
+        font-size: 0.775rem;
+        color: #4b5563;
+        overflow:hidden;
+        white-space:nowrap;
+        text-overflow: ellipsis;
+    }
+
+    &__bio {
+        margin-top: 12px;
+        color: #374151;
+        font-size: 0.875rem;
+        text-align: center;
+        overflow: hidden;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+    }
+
+    &__info {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        font-size: 0.875rem;
+        color: #4b5563;
+        text-align: center;
+    }
+
+    &__info-row {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        .icon {
+            width: 16px;
+            height: 16px;
+            margin-right: 4px;
+            flex-shrink: 0;
+        }
+    }
+
+    &__stats {
+        display: flex;
+        justify-content: center;
+        gap: 16px;
+
+        .icon {
+            width: 16px;
+            height: 16px;
+            margin-right: 4px;
+        }
+    }
+
+    &__stat {
+        display: flex;
+        align-items: center;
+    }
+
+    &__score {
+        font-size: 0.75rem;
+        color: #6b7280;
+    }
+
+    &__footer {
+        margin-top: 16px;
+        text-align: center;
+    }
+
+    &__profile-btn {
+        display: inline-flex;
+        align-items: center;
+        padding: 6px 12px;
+        border: 1px solid #d1d5db;
+        background: white;
+        font-size: 0.875rem;
+        font-weight: 500;
+        border-radius: 6px;
+        color: #374151;
+        transition: background 0.15s ease;
+
+        &:hover {
+            background: #f9fafb;
+        }
+
+        &:focus {
+            outline: none;
+            box-shadow: 0 0 0 2px #3b82f6;
+        }
+
+        .icon {
+            width: 16px;
+            height: 16px;
+            margin-right: 6px;
+        }
+    }
+}

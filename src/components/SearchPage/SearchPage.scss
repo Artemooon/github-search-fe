@@ -1,0 +1,112 @@
+.search-page {
+    background-color: white;
+    border: 1px solid #ddd;
+    padding: 30px;
+    border-radius: 10px;
+    margin: 50px auto;
+    max-width: 850px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    font-family: Arial, sans-serif;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+
+    .header-text {
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+    }
+}
+
+.github-icon {
+    width: 40px;
+    height: 40px;
+    margin-right: 10px;
+}
+
+h1 {
+    font-size: 22px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.caption {
+    color: #666;
+    font-size: 14px;
+}
+
+.search-bar {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.search-bar input {
+    flex: 1;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.search-bar select {
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    background-color: #fff;
+}
+
+.clear-cache-btn {
+    background-color: #f5f5f5;
+    border: 1px solid #ccc;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.clear-cache-btn:hover {
+    background-color: #e0e0e0;
+}
+
+.status {
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.status.error {
+    color: red;
+}
+
+.search-header-bar {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.skeleton-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 16px;
+  margin: 20px 0;
+}
+
+.skeleton-card {
+  height: 120px;
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 37%, #f0f0f0 63%);
+  border-radius: 8px;
+  animation: skeleton-loading 1.2s infinite ease-in-out;
+}
+
+@keyframes skeleton-loading {
+  0% {
+    background-position: -200px 0;
+  }
+  100% {
+    background-position: calc(200px + 100%) 0;
+  }
+}
